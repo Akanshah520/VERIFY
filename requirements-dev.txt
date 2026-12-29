@@ -1,0 +1,8 @@
+-r requirements.txt
+fastapi
+uvicorn
+python-multipart
+httpx
+pytest
+requests
+pdfplumber

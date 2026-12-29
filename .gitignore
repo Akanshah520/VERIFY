@@ -6,3 +6,5 @@ __pycache__/
 .vscode/
 env.yaml
 image_corpus/
+
+.streamlit/secrets.toml

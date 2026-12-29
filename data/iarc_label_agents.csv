@@ -1,0 +1,30 @@
+name,cas_number,iarc_group,volume,aliases,context
+Aspartame,22839-47-0,2B,134,E951|951|aspartaam|aspartam,Sweetener. Possibly carcinogenic when eaten.
+Methyleugenol,93-15-2,2A,134,methyl eugenol|eugenol methyl ether,Occurs in some flavourings and fragrances.
+Isoeugenol,97-54-1,2B,134,iso-eugenol,Occurs in some flavourings and fragrances.
+Talc,14807-96-6,2A,136,talcum|talcum powder|E553b,IARC moved talc to Group 2A in 2024.
+Titanium dioxide,13463-67-7,2B,93,E171|171|CI 77891|pigment white 6|dioxyde de titane|titandioxid,The evidence is for breathing in the dust. It matters most for loose powders and sprays.
+Coal tar,8007-45-2,1,100F,coal tar extract|solubilized coal tar extract|coal tar solution|sulfolated coal tar extract|liquor carbonis detergens|coal-tar distillation,IARC's entry is for coal-tar distillation. The strongest evidence comes from work exposure.
+Coconut oil diethanolamine condensate,68603-42-9,2B,101,cocamide DEA|cocamide diethanolamine|coconut diethanolamide|coconut oil diethanolamide,Foaming agent in some shampoos and soaps. Cocamide MEA is a different ingredient.
+Diethanolamine,111-42-2,2B,101,DEA,Triethanolamine (TEA) is a different ingredient.
+Ethanol,64-17-5,1,100E,alcohol|alcohol denat|denatured alcohol|ethyl alcohol,The evidence is for drinking alcoholic beverages and not for skin products.
+Butylated hydroxyanisole,25013-16-5,2B,40,BHA|E320|320,Preservative. In skincare BHA can also mean beta hydroxy acid (salicylic acid) which is a different ingredient.
+Potassium bromate,7758-01-2,2B,73,E924|E924a|924|924a|bromated flour,Flour treatment agent. Banned in food in many countries.
+4-Methylimidazole,822-36-6,2B,101,4-MEI|4-MeI|4-methyl imidazole,Can form in some caramel colours. Labels rarely name it.
+Formaldehyde,50-00-0,1,100F,formalin|methanal|E240|240,The strongest evidence is for breathing it in.
+Benzophenone,119-61-9,2B,101,,Benzophenone-3 (oxybenzone) is a different ingredient.
+Carbon black,1333-86-4,2B,93,CI 77266|black 2,The evidence is for breathing in the dust.
+Acrylamide,79-06-1,2A,60,,Forms when starchy food is fried or baked. Labels rarely name it.
+"Aloe vera, whole leaf extract",,2B,108,aloe vera whole leaf extract|whole leaf aloe vera extract,Applies to whole leaf extract only. Aloe gel or juice with the latex removed is different.
+Ginkgo biloba extract,90045-36-6,2B,108,ginkgo extract|ginkgo biloba leaf extract,
+Goldenseal root powder,,2B,108,goldenseal root|hydrastis canadensis root powder,
+Kava extract,9000-38-8,2B,108,kava kava extract|piper methysticum extract,
+Pulegone,89-82-7,2B,108,,Occurs in pennyroyal and some mint oils.
+Nitrate or nitrite (ingested),,2A,94,sodium nitrite|potassium nitrite|sodium nitrate|potassium nitrate|E249|E250|E251|E252|249|250|251|252,Applies when eaten under conditions that form nitrosamines in the body. Mostly relevant to cured meat.
+Areca nut,,1,100E,betel nut|supari|areca catechu,Applies to chewing it with or without tobacco.
+Processed meat,,1,114,bacon|ham|salami|pepperoni,Applies to eating it regularly.
+Red meat,,2A,114,beef|pork|lamb|mutton|veal,Applies to eating it regularly.
+Caffeic acid,331-39-5,2B,56,,Also occurs naturally in coffee and many fruits.
+"Carrageenan, degraded",53973-98-1,2B,31,poligeenan|degraded carrageenan,"Ordinary food carrageenan (E407) is a different entry, Group 3."
+Citrus Red No. 2,6358-53-8,2B,8,citrus red 2|E121|CI 12156,Colour once used on orange peel.
+"1,4-Dioxane",123-91-1,2B,71,,A trace impurity in some foaming agents. Labels rarely name it.

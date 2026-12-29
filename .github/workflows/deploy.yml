@@ -1,8 +1,8 @@
 name: Deploy to Cloud Run
 
+# The Google Cloud project is gone, so this only runs when started by hand.
 on:
-  push:
-    branches: [main]
+  workflow_dispatch:
 
 jobs:
   deploy:

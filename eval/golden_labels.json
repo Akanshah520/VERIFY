@@ -1,0 +1,490 @@
+[
+  {
+    "image": "Avene_pt.jpg",
+    "product_type": "topical",
+    "ingredients": [
+      "TITANIUM DIOXIDE",
+      "ZINC OXIDE"
+    ],
+    "listed_substances": [
+      "Titanium dioxide"
+    ],
+    "checked_by_owner": false,
+    "note": ""
+  },
+  {
+    "image": "Bisleri_ne.png",
+    "product_type": "edible",
+    "ingredients": [
+      "Treated Water",
+      "Minerals",
+      "Salts of Calcium",
+      "Magnesium",
+      "Potassium"
+    ],
+    "listed_substances": [],
+    "checked_by_owner": false,
+    "note": ""
+  },
+  {
+    "image": "Canderal_pe.jpg",
+    "product_type": "edible",
+    "ingredients": [
+      "Lactose",
+      "aspartaam",
+      "acesulfaam-K",
+      "microcristallijne cellulose",
+      "aroma"
+    ],
+    "listed_substances": [
+      "Aspartame"
+    ],
+    "checked_by_owner": false,
+    "note": "Dutch and French label, blurry. Aspartame is clear. The rest is partial."
+  },
+  {
+    "image": "DHS_nt.jpg",
+    "product_type": "topical",
+    "ingredients": [
+      "Salicylic Acid USP 3%",
+      "Purified Water",
+      "Sodium C14-16 Olefin Sulfonate",
+      "TEA Lauryl Sulfate",
+      "Cocamidopropyl Betaine",
+      "Cocamidopropyl Hydroxysultaine",
+      "PEG-8 Disteareate",
+      "Disodium EDTA"
+    ],
+    "listed_substances": [],
+    "checked_by_owner": false,
+    "note": ""
+  },
+  {
+    "image": "DHS_tar_pt.jpg",
+    "product_type": "topical",
+    "ingredients": [
+      "Solubilized Coal Tar Extract",
+      "Coal Tar",
+      "Purified Water",
+      "Sodium Laureth Sulfate",
+      "Cocamidopropyl Hydroxysultaine",
+      "PEG 8 Distearate",
+      "Sodium Chloride",
+      "Citric Acid"
+    ],
+    "listed_substances": [
+      "Coal tar"
+    ],
+    "checked_by_owner": false,
+    "note": "v1 skipped the active ingredient."
+  },
+  {
+    "image": "Neutrogena_nt.jpg",
+    "product_type": "topical",
+    "ingredients": [
+      "Salicylic Acid",
+      "Water",
+      "Sodium C14-16 Olefin Sulfonate",
+      "Cocamidopropyl Betaine",
+      "Polyquaternium-22",
+      "Sodium Citrate",
+      "Sodium Lauroyl Sarcosinate",
+      "Hexylene Glycol",
+      "Linoleamidopropyl PG-Dimonium Chloride Phosphate"
+    ],
+    "listed_substances": [],
+    "checked_by_owner": false,
+    "note": ""
+  },
+  {
+    "image": "Nizoral_nt.png",
+    "product_type": "topical",
+    "ingredients": [
+      "Ketoconazole",
+      "benzyl alcohol",
+      "BHT",
+      "blue 1",
+      "citric acid",
+      "cocamide MEA",
+      "fragrance",
+      "glycol distearate",
+      "hydrochloric acid",
+      "hydroxypropyl methylcellulose",
+      "polyquaternium-7",
+      "sodium benzoate",
+      "sodium chloride",
+      "sodium cocoyl sarcosinate",
+      "sodium hydroxide",
+      "sodium laureth sulfate",
+      "tetrasodium EDTA",
+      "water"
+    ],
+    "listed_substances": [],
+    "checked_by_owner": false,
+    "note": "v1 skipped the active ingredient."
+  },
+  {
+    "image": "Thera_pt.jfif",
+    "product_type": "topical",
+    "ingredients": [
+      "Solubilized Coal Tar Extract",
+      "Coal Tar",
+      "water",
+      "sodium laureth sulfate",
+      "cocamide MEA",
+      "cocamidopropyl betaine",
+      "laureth-4",
+      "fragrance",
+      "polysorbate 20",
+      "citric acid",
+      "sodium chloride",
+      "tetrasodium EDTA",
+      "DMDM hydantoin",
+      "caramel",
+      "red 40"
+    ],
+    "listed_substances": [
+      "Coal tar"
+    ],
+    "checked_by_owner": false,
+    "note": ""
+  },
+  {
+    "image": "allergy_info_ne.jpg",
+    "product_type": "edible",
+    "ingredients": [
+      "enriched wheat flour",
+      "sugar",
+      "glucose-fructose",
+      "dark chocolate chunk",
+      "chocolate liquor",
+      "dextrose",
+      "cocoa butter",
+      "milk ingredients",
+      "soya lecithin",
+      "natural flavour",
+      "chocolate chips",
+      "salt",
+      "artificial flavour",
+      "modified palm oil",
+      "cocoa powder",
+      "canola oil",
+      "soya oil",
+      "liquid whole eggs",
+      "sodium bicarbonate",
+      "baking powder"
+    ],
+    "listed_substances": [],
+    "checked_by_owner": false,
+    "note": ""
+  },
+  {
+    "image": "bbread_ne.png",
+    "product_type": "edible",
+    "ingredients": [
+      "Whole Wheat Flour",
+      "Refined Wheat Flour",
+      "Water",
+      "Yeast",
+      "Sugar",
+      "Edible Common Salt",
+      "Edible Vegetable Oil",
+      "Palm",
+      "Wheat Gluten",
+      "Wheat Bran",
+      "Soya Flour",
+      "Emulsifiers",
+      "471",
+      "481",
+      "Class II Preservative",
+      "282",
+      "Condensed Milk",
+      "Antioxidant",
+      "300",
+      "Improver",
+      "1100",
+      "Acidity Regulator",
+      "260"
+    ],
+    "listed_substances": [],
+    "checked_by_owner": false,
+    "note": "v1 read 1100 as 1330."
+  },
+  {
+    "image": "coke_pe.jfif",
+    "product_type": "edible",
+    "ingredients": [
+      "Carbonated Water",
+      "338",
+      "331(iii)",
+      "951",
+      "950",
+      "211",
+      "Caffeine",
+      "150d",
+      "Natural Flavouring Substances",
+      "Aspartame",
+      "Acesulfame Potassium"
+    ],
+    "listed_substances": [
+      "Aspartame"
+    ],
+    "checked_by_owner": false,
+    "note": "The codes are blurry. Aspartame is also named in the warning text, which is clear."
+  },
+  {
+    "image": "equal_pe.jpg",
+    "product_type": "edible",
+    "ingredients": [
+      "dextrose",
+      "maltodextrin",
+      "aspartame",
+      "acesulfame potassium"
+    ],
+    "listed_substances": [
+      "Aspartame"
+    ],
+    "checked_by_owner": false,
+    "note": ""
+  },
+  {
+    "image": "fizz_ne.jpg",
+    "product_type": "edible",
+    "ingredients": [
+      "Water",
+      "Sugar",
+      "INS 290",
+      "INS 330",
+      "INS 211",
+      "INS 300",
+      "Apple flavouring"
+    ],
+    "listed_substances": [],
+    "checked_by_owner": false,
+    "note": "Too blurry to read every code. Low certainty."
+  },
+  {
+    "image": "fruit_jelly_ne.jpg",
+    "product_type": "edible",
+    "ingredients": [
+      "Glucose Syrup",
+      "Sugar",
+      "Dextrose",
+      "Modified Tapioca Starch",
+      "Modified Potato Starch",
+      "Citric Acid",
+      "Malic Acid",
+      "Lactic Acid",
+      "Rice Protein",
+      "Invert Sugar Syrup",
+      "E331",
+      "E332",
+      "Pectin",
+      "Flavourings",
+      "Paprika Extract",
+      "Coconut Oil",
+      "Palm Kernel Oil",
+      "Apple Concentrate",
+      "Blackcurrant Concentrate",
+      "Carrot Concentrate",
+      "Hibiscus Concentrate",
+      "Pumpkin Concentrate",
+      "Radish Concentrate",
+      "Tomato Concentrate",
+      "Carnauba Wax",
+      "Potato Protein"
+    ],
+    "listed_substances": [],
+    "checked_by_owner": false,
+    "note": ""
+  },
+  {
+    "image": "lakme_powder_pt.jpg",
+    "product_type": "topical",
+    "ingredients": [
+      "Talc",
+      "Calcium Carbonate",
+      "Zinc Stearate",
+      "Magnesium Stearate",
+      "Aluminum Starch Octenylsuccinate",
+      "Perfume",
+      "Dipropylene Glycol",
+      "Titanium Dioxide",
+      "Aluminum Hydroxide",
+      "Stearic Acid",
+      "Niacinamide",
+      "Tocopheryl Acetate",
+      "Methylparaben",
+      "Pyridoxine Hydrochloride",
+      "Zinc Oxide",
+      "Octylmethoxy Cinnamate",
+      "Alpha-isomethyl Ionone",
+      "Benzyl Alcohol",
+      "Benzyl Salicylate",
+      "Cinnamyl Alcohol",
+      "Citral",
+      "Citronellol",
+      "Coumarin",
+      "Geraniol",
+      "Hexyl Cinnamal",
+      "Limonene",
+      "Linalool",
+      "CI 77491",
+      "CI 15850",
+      "CI 19140"
+    ],
+    "listed_substances": [
+      "Talc",
+      "Titanium dioxide"
+    ],
+    "checked_by_owner": false,
+    "note": ""
+  },
+  {
+    "image": "protein_bar_ne.jpg",
+    "product_type": "edible",
+    "ingredients": [
+      "Oats",
+      "Honey",
+      "Cashew Butter",
+      "Brown Rice",
+      "Pumpkin Seeds",
+      "Egg Whites",
+      "Almonds",
+      "Chocolate",
+      "High Oleic Sunflower Oil",
+      "Coconut Sugar",
+      "Oat Fiber",
+      "Cocoa",
+      "Natural Flavors",
+      "Sea Salt"
+    ],
+    "listed_substances": [],
+    "checked_by_owner": false,
+    "note": "v1 read brown rice as a syrup."
+  },
+  {
+    "image": "rite_pt.png",
+    "product_type": "topical",
+    "ingredients": [
+      "Solubilized coal tar extract",
+      "coal tar",
+      "water",
+      "sodium laureth sulfate",
+      "cocamidopropyl betaine",
+      "cocamide MEA",
+      "laureth-4",
+      "polysorbate 20",
+      "bis-hydroxyethyl dihydroxypropyl stearammonium chloride",
+      "PEG-120 methyl glucose dioleate",
+      "disodium EDTA",
+      "citric acid",
+      "phenoxyethanol",
+      "fragrance",
+      "methylchloroisothiazolinone",
+      "methylisothiazolinone",
+      "red 40",
+      "blue 1",
+      "yellow 5",
+      "yellow 6"
+    ],
+    "listed_substances": [
+      "Coal tar"
+    ],
+    "checked_by_owner": false,
+    "note": "Slightly blurry. v1 read the coal tar as sulfur and salicylic acid."
+  },
+  {
+    "image": "snickers_ne.jpg",
+    "product_type": "edible",
+    "ingredients": [
+      "Date Paste",
+      "Peanuts",
+      "Palm Oil",
+      "Glucose Syrup",
+      "Milk Chocolate",
+      "Sugar",
+      "Cocoa Butter",
+      "Skimmed Milk Powder",
+      "Cocoa Mass",
+      "Lactose",
+      "Whey Permeate",
+      "Milk",
+      "Palm Fat",
+      "Whey Powder",
+      "Milk Fat",
+      "Emulsifier",
+      "Soya Lecithin",
+      "Vanilla Extract",
+      "Raisins",
+      "Flavouring",
+      "Salt"
+    ],
+    "listed_substances": [],
+    "checked_by_owner": false,
+    "note": ""
+  },
+  {
+    "image": "tarsum_pt.jpg",
+    "product_type": "topical",
+    "ingredients": [
+      "Coal Tar",
+      "Water",
+      "TEA-Lauryl Sulfate",
+      "Sodium Lauryl Sulfate",
+      "Cocamide DEA",
+      "Alcohol",
+      "Salicylic Acid",
+      "Sodium Chloride",
+      "Fragrance"
+    ],
+    "listed_substances": [
+      "Coal tar",
+      "Coconut oil diethanolamine condensate",
+      "Ethanol"
+    ],
+    "checked_by_owner": false,
+    "note": ""
+  },
+  {
+    "image": "mac_lipstick_pt.jpg",
+    "product_type": "topical",
+    "ingredients": [
+      "OCTYLDODECANOL",
+      "RICINUS COMMUNIS (CASTOR) SEED OIL",
+      "SILICA",
+      "TRICAPRYLYL CITRATE",
+      "ISONONYL ISONONANOATE",
+      "OZOKERITE",
+      "PARAFFIN",
+      "PHENYL TRIMETHICONE",
+      "MICROCRYSTALLINE WAX",
+      "ETHYLHEXYL PALMITATE",
+      "CAPRYLIC/CAPRIC TRIGLYCERIDE",
+      "COPERNICIA CERIFERA (CARNAUBA) WAX",
+      "ASCORBYL PALMITATE",
+      "TOCOPHEROL",
+      "STEARYL STEAROYL STEARATE",
+      "VANILLIN",
+      "BHT",
+      "MICA",
+      "TITANIUM DIOXIDE",
+      "IRON OXIDES",
+      "BLUE 1 LAKE",
+      "CARMINE",
+      "RED 6 LAKE",
+      "RED 7 LAKE",
+      "RED 21 LAKE",
+      "RED 28 LAKE",
+      "RED 30 LAKE",
+      "RED 33 LAKE",
+      "YELLOW 5 LAKE",
+      "YELLOW 6 LAKE"
+    ],
+    "listed_substances": [
+      "Titanium dioxide"
+    ],
+    "checked_by_owner": false,
+    "note": "v1's typed list missed ethylhexyl palmitate."
+  }
+]
