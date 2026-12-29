@@ -1,0 +1,393 @@
+name,cas_number,iarc_group
+Formaldehyde,50-00-0,1
+Phenobarbital,50-06-6,2B
+Mitomycin C,50-07-7,2B
+"DDT (4,4'-dichlorodiphenyltrichloroethane)",50-29-3,2A
+Benzo[a]pyrene,50-32-8,1
+Propylthiouracil,51-52-5,2B
+Nitrogen mustard,51-75-2,2A
+Ethyl carbamate (Urethane),51-79-6,2A
+Thiotepa,52-24-4,1
+"Dibenz[a,h]anthracene",53-70-3,2A
+N-Nitrosodiethylamine,55-18-5,2A
+Busulfan,55-98-1,1
+Methylthiouracil,56-04-2,2B
+Carbon tetrachloride,56-23-5,2B
+Parathion,56-38-2,2B
+Diethylstilbestrol,56-53-1,1
+Benz[a]anthracene,56-55-3,2B
+Chloramphenicol,56-75-7,2A
+"1,1-Dimethylhydrazine",57-14-7,2B
+Phenytoin,57-41-0,2B
+beta-Propiolactone,57-57-8,2B
+Chlordane,57-74-9,2B
+Lindane (see also Hexachlorocyclohexanes),58-89-9,1
+Hydrochlorothiazide,58-93-5,2B
+N-Nitrosomorpholine,59-89-2,2B
+para-Aminoazobenzene,60-09-3,2B
+para-Dimethylaminoazobenzene,60-11-7,2B
+Acetamide,60-35-5,2B
+Niridazole,61-57-4,2B
+Phenacetin,62-44-2,1
+Ethyl methanesulfonate,62-50-0,2B
+Thioacetamide,62-55-5,2B
+Dichlorvos,62-73-7,2B
+N-Nitrosodimethylamine,62-75-9,2A
+Phenoxybenzamine hydrochloride,63-92-3,2B
+Ethanol in alcoholic beverages,64-17-5,1
+Diethyl sulfate,64-67-5,2A
+Methyl methanesulfonate,66-27-3,2A
+Uracil mustard,66-75-1,2B
+Chloroform,67-66-3,2B
+Hexachloroethane,67-72-1,2B
+"N,N-Dimethylformamide",68-12-2,2A
+N-Methyl-N´-nitro-N-nitrosoguanidine (MNNG),70-25-7,2A
+Benzene,71-43-2,1
+Medroxyprogesterone acetate,71-58-9,2B
+Trypan blue,72-57-1,2B
+Vinyl chloride,75-01-4,1
+Vinyl fluoride,75-02-5,2A
+Acetaldehyde,75-07-0,2B
+Acetaldehyde associated with consumption of alcoholic beverages,75-07-0,1
+Dichloromethane (Methylene chloride),75-09-2,2A
+Ethylene oxide,75-21-8,1
+Bromodichloromethane,75-27-4,2B
+Vinylidene chloride,75-35-4,2B
+Nitromethane,75-52-5,2B
+2-Methylaziridine (Propyleneimine),75-55-8,2B
+Propylene oxide,75-56-9,2B
+Dimethylarsinic acid,75-60-5,2B
+Chloral,75-87-6,2A
+Trichloroacetic acid,76-03-9,2B
+Heptachlor,76-44-8,2B
+Phenolphthalein,77-09-8,2B
+Dimethyl sulfate,77-78-1,2A
+Isoprene,78-79-5,2B
+"1,2-Dichloropropane",78-87-5,1
+Trichloroethylene,79-01-6,1
+Acrylamide,79-06-1,2A
+"1,1,2,2-Tetrachloroethane",79-34-5,2B
+Dichloroacetic acid,79-43-6,2B
+Dimethylcarbamoyl chloride,79-44-7,2A
+2-Nitropropane,79-46-9,2B
+Tetrabromobisphenol A,79-94-7,2A
+"1-Amino-2,4-dibromoanthraquinone",81-49-2,2B
+Anthraquinone,84-65-1,2B
+Carbazole,86-74-8,2B
+"2,6-Dimethylaniline (2,6-Xylidine)",87-62-7,2B
+Pentachlorophenol (see also Polychlorophenols),87-86-5,1
+"2,4,6-Trichlorophenol (see also Polychlorophenols)",88-06-2,2B
+2-Nitrotoluene,88-72-2,2A
+2-Chloronitrobenzene,88-73-3,2B
+"1,4-Dichloro-2-nitrobenzene",89-61-2,2B
+Pulegone,89-82-7,2B
+ortho-Anisidine,90-04-0,2B
+"Michler’s ketone [4,4´-Bis(dimethylamino)-benzophenone]",90-94-8,2B
+Naphthalene,91-20-3,2B
+Quinoline,91-22-5,2B
+2-Nitroanisole,91-23-6,2B
+2-Naphthylamine,91-59-8,1
+"3,3'-Dichlorobenzidine",91-94-1,2B
+4-Aminobiphenyl,92-67-1,1
+Benzidine,92-87-5,1
+Methyleugenol,93-15-2,2B
+Dihydrosafrole,94-58-6,2B
+Safrole,94-59-7,2B
+"2,4-D (2,4-dichlorophenoxyacetic acid) (See also Chlorophenoxy herbicides)",94-75-7,2B
+Sulfallate,95-06-7,2B
+ortho-Toluidine,95-53-4,1
+ortho-Phenylenediamine,95-54-5,2B
+4-Chloro-ortho-toluidine,95-69-2,2A
+"2,4-Diaminotoluene",95-80-7,2B
+4-Chloro-ortho-phenylenediamine,95-83-0,2B
+2-Amino-4-chlorophenol,95-85-2,2B
+"Styrene-7,8-oxide",96-09-3,2A
+"1,2-Dibromo-3-chloropropane",96-12-8,2B
+"2,3-Dibromopropan-1-ol",96-13-9,2B
+"1,2,3-Trichloropropane",96-18-4,2A
+"1,3-Dichloro-2-propanol",96-23-1,2B
+"3-Monochloro-1,2-propanediol",96-24-2,2B
+Methyl acrylate,96-33-3,2B
+ortho-Aminoazotoluene,97-56-3,2B
+Furfuryl alcohol,98-00-0,2B
+Cumene,98-82-8,2B
+a-Methylstyrene,98-83-9,2B
+Nitrobenzene,98-95-3,2B
+"N,N-Dimethyl-p-toluidine",99-97-8,2B
+4-Chloronitrobenzene,100-00-5,2B
+para-Nitroanisole,100-17-4,2B
+4-Vinylcyclohexene,100-40-3,2B
+Ethylbenzene,100-41-4,2B
+Styrene,100-42-5,2A
+N-Nitrosopiperidine,100-75-4,2B
+"4,4'-Methylenebis(2-chloroaniline) (MOCA)",101-14-4,1
+"Michler’s base [4,4´-methylenebis(N,N-dimethyl) benzenamine]",101-61-1,2B
+"4,4'-Methylenedianiline",101-77-9,2B
+"4,4'-Diaminodiphenyl ether",101-80-4,2B
+Diglycidyl resorcinol ether,101-90-6,2B
+2-Ethylhexyl acrylate,103-11-7,2B
+para-Dichlorobenzene,106-46-7,2B
+para-Chloroaniline,106-47-8,2B
+4-Vinylcyclohexene diepoxide,106-87-6,2B
+"1,2-Epoxybutane",106-88-7,2B
+Epichlorohydrin,106-89-8,2A
+Ethylene dibromide,106-93-4,2A
+1-Bromopropane,106-94-5,2B
+"1,3-Butadiene",106-99-0,1
+"1,2-Dichloroethane",107-06-2,2B
+Acrylonitrile,107-13-1,2B
+Vinyl acetate,108-05-4,2B
+Methyl isobutyl ketone,108-10-1,2B
+Melamine,108-78-1,2B
+Tetrahydrofuran,109-99-9,2B
+Furan,110-00-9,2B
+Pyridine,110-86-1,2B
+Diethanolamine,111-42-2,2B
+Azaserine,115-02-6,2B
+Chlorendic acid,115-28-6,2B
+Tetrafluoroethylene,116-14-3,2A
+"Dantron (Chrysazin; 1,8-Dihydroxyanthraquinone)",117-10-2,2B
+Di(2-ethylhexyl)phthalate,117-81-7,2B
+Hexachlorobenzene,118-74-1,2B
+Benzophenone,119-61-9,2B
+"3,3'-Dimethoxybenzidine (ortho-Dianisidine)",119-90-4,2B
+"3,3'-Dimethylbenzidine (ortho-Tolidine)",119-93-7,2B
+para-Cresidine,120-71-8,2B
+Catechol,120-80-9,2B
+"2,4-Dinitrotoluene",121-14-2,2B
+Malathion,121-75-5,2A
+Phenyl glycidyl ether,122-60-1,2B
+β-Myrcene,123-35-3,2B
+"1,4-Dioxane",123-91-1,2B
+Methylarsonic acid,124-58-3,2B
+Primidone,125-33-7,2B
+Griseofulvin,126-07-8,2B
+"Tris(2,3-dibromopropyl) phosphate",126-72-7,2A
+Nitrogen mustard N-oxide,126-85-2,2B
+Chloroprene,126-99-8,2B
+Tetrachloroethylene (Perchloroethylene),127-18-4,2A
+"N,N-Dimethylacetamide",127-69-5,2B
+2-Methyl-1-nitroanthraquinone (uncertain purity),129-15-7,2B
+1-Hydroxyanthraquinone,129-43-1,2B
+Sodium ortho-phenylphenate,132-27-4,2B
+Phenazopyridine hydrochloride,136-40-3,2B
+Nitrilotriacetic acid and its salts,139-13-9,2B
+"4,4'-Thiodianiline",139-65-1,2B
+Aramite®,140-57-8,2B
+Ethyl acrylate,140-88-5,2B
+Thiouracil,141-90-2,2B
+"2,4-Hexadienal",142-83-6,2B
+Chlordecone (Kepone),143-50-0,2B
+Melphalan,148-82-3,1
+2-Mercaptobenzothiazole,149-30-4,2A
+Aziridine,151-56-4,2B
+Bischloroethyl nitrosourea (BCNU),154-93-8,2A
+"Dibenzo[a,i]pyrene",189-55-9,2B
+"Dibenzo[a,h]pyrene",189-64-0,2B
+"Dibenzo[a,l]pyrene",191-30-0,2A
+"Indeno[1,2,3-cd]pyrene",193-39-5,2B
+"7H-Dibenzo[c,g]carbazole",194-59-2,2B
+Benzo[c]phenanthrene,195-19-7,2B
+Benz[j]aceanthrylene,202-33-5,2B
+Benzo[j]fluoranthene,205-82-3,2B
+Benzo[b]fluoranthene,205-99-2,2B
+Benzo[k]fluoranthene,207-08-9,2B
+Chrysene,218-01-9,2B
+"Dibenz[a,j]acridine",224-42-0,2A
+"Dibenz[c,h]acridine",224-53-3,2B
+"Dibenz[a,h]acridine",226-36-8,2B
+Benzofuran,271-89-6,2B
+Methoxsalen (8-methoxypsoralen) plus ultraviolet A radiation,298-81-7,1
+Treosulfan,299-75-2,1
+Hydrazine,302-01-2,2A
+Chloral hydrate,302-17-0,2A
+Lasiocarpine,303-34-4,2B
+Ochratoxin A,303-47-9,2B
+Chlorambucil,305-03-3,1
+Aristolochic acid,313-67-7,1
+"Aristolochic acid, plants containing",313-67-7,1
+Monocrotaline,315-22-0,2B
+Azacitidine,320-67-2,2A
+Caffeic acid,331-39-5,2B
+Diazinon,333-41-5,2A
+Perfluorooctanoic acid (PFOA),335-67-1,2B
+Procarbazine hydrochloride,366-70-1,2A
+Triamterene,396-01-0,2B
+Metronidazole,443-48-1,2B
+Azathioprine,446-86-6,1
+5-Methoxypsoralen,484-20-8,2A
+Auramine,492-80-8,2B
+Chlornaphazine,494-03-1,1
+Sulfur mustard,505-60-2,1
+Tetranitromethane,509-14-8,2B
+1-Chloro-2-methylpropene,513-37-1,2B
+Merphalan,531-76-0,2B
+N-[4-(5-Nitro-2-furyl)-2-thiazolyl]acetamide,531-82-8,2B
+"1,2-Dimethylhydrazine",540-73-8,2A
+Isobutyl nitrite,542-56-3,2B
+"1,3-Dichloropropene (technical-grade)",542-75-6,2B
+1-[(5-Nitrofurfurylidene)amino]-2-imidazolidinone,555-84-0,2B
+Glycidol,556-52-5,2A
+"3-Chloro-2-methylpropene, technical grade",563-47-3,2B
+CI Basic Red 9,569-61-9,2B
+Methylazoxymethanol acetate,592-62-1,2B
+Vinyl bromide,593-60-2,2A
+Sulfasalazine,599-79-1,2B
+5-Nitroacenaphthene,602-87-9,2B
+Oxazepam,604-75-1,2B
+"2,6-Dinitrotoluene",606-20-2,2B
+2-Nitrofluorene,607-57-8,2B
+"2,4-Dichloro-1-nitrobenzene",611-06-3,2B
+"N,N'-Diacetylbenzidine",613-35-4,2B
+"2,4-Diaminoanisole",615-05-4,2B
+ortho-Phenylenediamine dihydrochloride,615-28-1,2B
+N-Methyl-N-nitrosourethane,615-53-2,2B
+N-Nitrosodi-n-propylamine,621-64-7,2B
+"1,1,1,2-Tetrachloroethane",630-20-6,2B
+Dibromoacetic acid,631-64-1,2B
+Magenta,632-99-5,2B
+Hexamethylphosphoramide,680-31-9,2B
+N-Methyl-N-nitrosourea,684-93-5,2A
+2-Methylimidazole,693-98-1,2B
+"2-Amino-5-(5-nitro-2-furyl)-1,3,4-thiadiazole",712-68-5,2B
+N-Ethyl-N-nitrosourea,759-73-9,2A
+Glycidaldehyde,765-34-4,2B
+Panfuran S (containing dihydroxymethylfuratrizine),794-93-4,2B
+Trichlormethine (Trimustine hydrochloride),817-09-4,2B
+4-Methylimidazole,822-36-6,2B
+"4,4'-Methylene bis(2-methylaniline)",838-88-0,2B
+N-Nitrosodi-n-butylamine,924-16-3,2B
+N-Nitrosopyrrolidine,930-55-2,2B
+Glyphosate,1071-83-6,2A
+N-Nitrosodiethanolamine,1116-54-7,2B
+"1,3-Propane sultone",1120-71-4,2A
+Antimony trioxide,1309-64-4,2B
+Vanadium pentoxide,1314-62-1,2B
+Molybdenum trioxide,1313-27-5,2B
+Carbon black,1333-86-4,2B
+Polychlorinated biphenyls,1336-36-3,1
+"Aflatoxins (B1, B2, G1, G2, M1)",1402-68-2,1
+"1,2-Diethylhydrazine",1615-80-1,2B
+Benzyl violet 4B,1694-09-3,2B
+"2,3,7,8-Tetrachlorodibenzo-para-dioxin",1746-01-6,1
+Nitrofen (technical-grade),1836-75-5,2B
+Chlorothalonil,1897-45-6,2B
+Mirex,2385-85-5,2B
+Captafol,2425-06-1,2A
+CI Direct Blue 15,2429-74-5,2B
+Disperse Blue 1,2475-45-8,2B
+Oil Orange SS,2646-17-5,2B
+HC Blue No. 1,2784-94-3,2B
+Diisopropyl sulfate,2973-10-6,2B
+beta-Butyrolactone,3068-88-0,2B
+Dibromoacetonitrile,3252-43-5,2B
+"2,2-Bis(bromomethyl)propane-1,3-diol",3296-90-0,2B
+Ponceau 3R,3564-09-8,2B
+2-(2-Formylhydrazino)-4-(5-nitro-2-furyl)thiazole,3570-75-0,2B
+AF-2 [2-(2-Furyl)-3-(5-nitro-2-furyl)acrylamide],3688-53-7,2B
+5-Methylchrysene,3697-24-3,2B
+Ponceau MX,3761-53-3,2B
+Nafenopin,3771-19-5,2B
+5-(Morpholinomethyl)-3-[(5-nitrofurfurylidene) amino]-2-oxazolidinone,3795-88-8,2B
+Dacarbazine,4342-03-4,2B
+N-Nitrosomethylvinylamine,4549-40-0,2B
+1-Nitropyrene,5522-43-0,2A
+Bromochloroacetic acid,5589-96-8,2B
+Citrus Red No. 2,6358-53-8,2B
+CI Acid Red 114,6459-94-5,2B
+Lead,7439-92-1,2B
+"Nickel, metallic and alloys",7440-02-0,2B
+Plutonium,7440-07-5,1
+Thorium-232 and its decay products,7440-29-1,1
+Arsenic and inorganic arsenic compounds,7440-38-2,1
+Beryllium and beryllium compounds,7440-41-7,1
+Cadmium and cadmium compounds,7440-43-9,1
+Cobalt and cobalt compounds,7440-48-4,2B
+Cobalt metal without tungsten carbide,7440-48-4,2B
+Zalcitabine,7481-89-2,2B
+6-Nitrochrysene,7496-02-8,2A
+Potassium bromate,7758-01-2,2B
+Toxaphene (Polychlorinated camphenes),8001-35-2,2B
+Creosotes,8001-58-9,2A
+Coal-tar distillation,8007-45-2,1
+Kava extract,9000-38-8,2B
+Iron-dextran complex,9004-66-4,2B
+Cobalt sulfate and other soluble cobalt(II) salts,10026-24-1,2B
+Radon-222 and its decay products,10043-92-2,1
+Sterigmatocystin,10048-13-2,2B
+Tamoxifen,10540-29-1,1
+N-Nitrosomethylethylamine,10595-95-6,2B
+Bleomycins,11056-06-7,2B
+"Palygorskite (Attapulgite) (long fibres, > 5 micrometres)",12174-11-7,2B
+1-(2-Chloroethyl)-3-cyclohexyl-1-nitrosourea (CCNU),13010-47-4,2A
+Radium-224 and its decay products,13233-32-4,1
+N-Nitrososarcosine,13256-22-9,2B
+Titanium dioxide,13463-67-7,2B
+"Semustine [1-(2-Chloroethyl)-3-(4-methylcyclohexyl)-1-nitrosourea, Methyl-CCNU]",13909-09-6,1
+Radium-226 and its decay products,13982-63-3,1
+"3,3′,4,4′-Tetrachloroazobenzene",14047-09-7,2A
+"Phosphorus-32, as phosphate",14596-37-3,1
+Talc-based body powder (perineal use of),14807-96-6,2B
+"Silica dust, crystalline, in the form of quartz or cristobalite",14808-60-7,1
+Cycasin,14901-08-7,2B
+Radium-228 and its decay products,15262-20-1,1
+"Trimethylolpropane triacrylate, technical grade",15625-89-5,2B
+Cisplatin,15663-27-1,2A
+3-Nitrobenzanthrone,17117-34-9,2B
+Chromium (VI) compounds,18540-29-9,1
+Streptozotocin,18883-66-4,2B
+Digoxin,20830-75-5,2B
+Daunomycin,20830-81-3,2B
+Tetrachlorvinphos,22248-79-9,2B
+Indium phosphide,22398-80-7,2A
+"3,9-Dinitrofluoranthene",22506-53-2,2B
+Adriamycin,23214-92-8,2A
+Riddelliine,23246-96-0,2B
+Butylated hydroxyanisole (BHA),25013-16-5,2B
+"trans-2-[(Dimethylamino)methylimino]-5-[2-(5-nitro-2-furyl)-vinyl]-1,3,4- oxadiazole",25962-77-0,2B
+"A-alpha-C (2-Amino-9H-pyrido[2,3-b]indole)",26148-68-5,2B
+Toluene diisocyanates,26471-62-5,2B
+Cyclopenta[cd]pyrene,27208-37-3,2A
+"3,3'-Dichloro-4,4'-diaminodiphenyl ether",28434-86-8,2B
+Teniposide,29767-20-2,2A
+Zidovudine (AZT),30516-87-1,2B
+Etoposide,33419-42-0,1
+Pentosan polysulfate sodium,37319-17-8,2B
+"1,6-Dinitropyrene",42397-64-8,2B
+"1,8-Dinitropyrene",42397-65-9,2B
+Indium tin oxide,50926-11-9,2B
+Amsacrine,51264-14-3,2B
+"Carrageenan, degraded (Poligeenan)",53973-98-1,2B
+Chlorozotocin,54749-90-5,2A
+1-tert-Butoxypropan-2-ol,57018-52-7,2B
+"2,3,4,7,8-Pentachlorodibenzofuran",57117-31-4,1
+"3,4,5,3’,4’-Pentachlorobiphenyl (PCB-126)",57465-28-8,1
+4-Nitropyrene,57835-92-4,2B
+Polybrominated biphenyls,59536-65-1,2A
+3-(N-Nitrosomethylamino)propionitrile,60153-49-3,2B
+"Trp-P-1 (3-Amino-1,4-dimethyl-5H-pyrido[4,3-b]indole)",62450-06-0,2B
+"Trp-P-2 (3-Amino-1-methyl-5H-pyrido[4,3-b]indole)",62450-07-1,2B
+"Bitumens, occupational exposure to oxidized bitumens and their emissions during roofing",64742-93-4,2A
+Mitoxantrone,65271-80-9,2B
+Coal-tar pitch,65996-93-2,1
+Erionite,66733-21-9,1
+"Glu-P-2 (2-Aminodipyrido[1,2-a:3',2'-d]imidazole)",67730-10-3,2B
+"Glu-P-1 (2-Amino-6-methyldipyrido[1,2-a:3',2'-d]imidazole)",67730-11-4,2B
+"MeA-alpha-C (2-Amino-3-methyl-9H-pyrido[2,3-b]indole)",68006-83-7,2B
+Shale oils,68308-34-9,1
+Coconut oil diethanolamine condensate,68603-42-9,2B
+"1,3-Dinitropyrene",75321-20-9,2B
+"IQ (2-Amino-3-methylimidazo[4,5-f]quinoline)",76180-96-6,2A
+"MeIQ (2-Amino-3,4-dimethylimidazo[4,5-f]quinoline)",77094-11-2,2B
+3-Chloro-4-(dichloromethyl)-5-hydroxy-2(5H)-furanone,77439-76-0,2B
+"MeIQx (2-Amino-3,8-dimethylimidazo[4,5-f]quinoxaline)",77500-04-0,2B
+Ginkgo biloba extract,90045-36-6,2B
+Microcystin-LR,101043-37-2,2B
+"PhIP (2-Amino-1-methyl-6-phenylimidazo[4,5-b]pyridine)",105650-23-5,2B
+"3,7-Dinitrofluoranthene",105735-71-5,2B
+Pioglitazone,111025-46-8,2A
+Fumonisin B1,116355-83-0,2B
+"Fusarium moniliforme, toxins derived from (fumonisin B1, fumonisin B2, and fusarin C)",116355-83-0,2B
+"Carbon nanotubes, multiwalled MWCNT-7",308068-56-6,2B
+"Silicon carbide, fibrous",308076-74-6,2B
+Silicon carbide whiskers,409-21-2,2A

@@ -1,0 +1,5 @@
+[
+  {"title": "Coal tar shampoo", "product_type": "topical", "ingredients": ["Coal Tar 2%", "Water", "TEA-Lauryl Sulfate", "Sodium Lauryl Sulfate", "Cocamide DEA", "Alcohol", "Salicylic Acid", "Sodium Chloride", "Fragrance"]},
+  {"title": "Diet cola", "product_type": "edible", "ingredients": ["Carbonated Water", "Acidity Regulator (338)", "Sweeteners (951, 950)", "Preservative (211)", "Caffeine", "Colour (150d)", "Natural Flavouring"]},
+  {"title": "Oat and nut bar", "product_type": "edible", "ingredients": ["Oats", "Honey", "Cashew Butter", "Egg Whites", "Almonds", "Pumpkin Seeds", "Chocolate", "Coconut Sugar", "Sea Salt"]}
+]

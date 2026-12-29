@@ -1,8 +1,4 @@
 langgraph
 groq
-pinecone
-sentence-transformers
 python-dotenv
-fastapi
-uvicorn
-python-multipart
+streamlit
