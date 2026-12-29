@@ -1,8 +1,8 @@
-import json
 import os
+import re
 
 from dotenv import load_dotenv
-from groq import BadRequestError, Groq, RateLimitError
+from groq import APIStatusError, Groq
 
 from .lookup import find, suggest
 from .state import AgentState
@@ -12,76 +12,98 @@ load_dotenv()
 # Groq retires models often, so the model can be changed without a code edit.
 VISION_MODEL = os.environ.get("GROQ_VISION_MODEL", "qwen/qwen3.8-27b")
 
-PROMPT = (
-    "Read this product label. Respond with ONLY a JSON object of this exact shape: "
-    '{"active_ingredients": ["..."], "ingredients": ["..."], "readable": true}. '
-    "Put anything under 'Active ingredient' or 'Drug Facts' in active_ingredients. "
-    "Put the ingredients or inactive ingredients list in ingredients. "
-    "Split bracketed lists into separate items, and keep additive codes such as 951 or E171. "
-    "Copy only words you can see. If the text is too blurry to read, set readable to false "
-    "and do not guess."
-)
+# Groq can refuse a request for asking for more output than the plan allows per
+# minute, even if the answer would be short. A long label needs about 400 tokens.
+MAX_OUTPUT_TOKENS = 900
+
+PROMPT = """Read the ingredients on this product label.
+
+First line: write FOOD if it is food or drink, or COSMETIC if it is a skin, hair, \
+makeup or medicated product. If the ingredients are too blurry to read, write only \
+BLURRY and stop. Never guess a word you can't see.
+
+After that, write one ingredient per line, with nothing else:
+- Start with anything under "Active ingredient" or "Drug Facts".
+- Then the ingredients or inactive ingredients.
+- Put each item from a bracketed list on its own line.
+- Keep additive codes such as 951 or E171."""
+
+PRODUCT_TYPES = {"FOOD": "edible", "COSMETIC": "topical"}
 
 
-def _image_type(image_b64):
-    return "image/png" if image_b64.startswith("iVBOR") else "image/jpeg"
-
-
-def _call_vision(image_b64, max_tokens):
-    client = Groq(api_key=os.environ["GROQ_API_KEY"])
+def _call_vision(image_b64):
+    """Return the model's text, and whether it was cut off at the token limit."""
+    # The app shows the wait itself, so the client must not retry silently.
+    client = Groq(api_key=os.environ["GROQ_API_KEY"], max_retries=0)
     response = client.chat.completions.create(
         model=VISION_MODEL,
         reasoning_effort="none",
-        response_format={"type": "json_object"},
-        max_completion_tokens=max_tokens,
+        max_completion_tokens=MAX_OUTPUT_TOKENS,
         temperature=0,
         messages=[{
             "role": "user",
             "content": [
                 {"type": "text", "text": PROMPT},
-                {"type": "image_url", "image_url": {
-                    "url": f"data:{_image_type(image_b64)};base64,{image_b64}"}},
+                {"type": "image_url", "image_url": {"url": f"data:image/jpeg;base64,{image_b64}"}},
             ],
         }],
     )
-    return json.loads(response.choices[0].message.content)
+    choice = response.choices[0]
+    return choice.message.content or "", choice.finish_reason == "length"
 
 
-def _failed(kind, message):
-    return {"raw_ingredients": [], "error_kind": kind, "extraction_error": message}
+def _failed(kind, message, retry_after=None):
+    return {"raw_ingredients": [], "error_kind": kind, "extraction_error": message, "retry_after": retry_after}
 
 
-def _cut_short(error):
-    """True when the reply ran out of tokens before the JSON was finished."""
-    return isinstance(error, json.JSONDecodeError) or "json_validate_failed" in str(error)
+def _limit_reached(error):
+    """Turn Groq's refusal into something the user can act on."""
+    print("Groq limit:", error)  # shows in the app's logs, with the exact limit
+    text = str(error).lower()
+    if "per day" in text:
+        return _failed("daily_limit", "Today's free photo reads are used up. You can still paste the ingredients.")
+    try:
+        wait = float(error.response.headers.get("retry-after", 30))
+    except ValueError:
+        wait = 30.0
+    return _failed("rate_limit", "The free photo reader is busy. Try again in a minute.", min(max(wait, 1), 65))
+
+
+def _parse(text):
+    """Split the reply into its first-line label and the ingredient names."""
+    lines = [re.sub(r"^\s*(?:[-*\u2022]|\d+[.)]\s)\s*", "", line).strip(" .,") for line in text.splitlines()]
+    lines = [line for line in lines if line]
+    kind = lines[0].upper().strip(":* ") if lines else "BLURRY"
+    if kind in (*PRODUCT_TYPES, "BLURRY"):
+        lines = lines[1:]
+    return kind, list(dict.fromkeys(lines))
 
 
 def extract_ingredients(state: AgentState) -> AgentState:
-    parsed = None
-    for max_tokens in (2048, 4096):
-        try:
-            parsed = _call_vision(state["image_b64"], max_tokens)
-            break
-        except RateLimitError:
-            return _failed("rate_limit", "The free AI quota is used up for now. Try again in a minute, or paste the ingredients instead.")
-        except (BadRequestError, json.JSONDecodeError) as error:
-            if not _cut_short(error):
-                raise
-    if parsed is None:
-        return _failed("unreadable", "This ingredient list is too long to read in one go. Try a closer photo, or paste the ingredients.")
+    try:
+        text, cut_off = _call_vision(state["image_b64"])
+    except APIStatusError as error:
+        if error.status_code not in (413, 429):  # Groq uses both for its limits
+            raise
+        return _limit_reached(error)
 
-    names = (parsed.get("active_ingredients") or []) + (parsed.get("ingredients") or [])
-    names = [n.strip() for n in names if isinstance(n, str) and n.strip()]
-    if parsed.get("readable") is False or not names:
-        return _failed("unreadable", "The label is too blurry to read safely. Try a sharper photo, or paste the ingredients.")
-    return {"raw_ingredients": list(dict.fromkeys(names))}
+    kind, names = _parse(text)
+    if kind == "BLURRY" or not names:
+        return _failed("unreadable", "The ingredients are too blurry to read safely. Try a sharper, closer photo.")
+    if cut_off and len(names) > 1:
+        names.pop()  # the last name may be half a word
+    return {
+        "raw_ingredients": names,
+        "incomplete": cut_off,
+        "product_type": state.get("product_type") or PRODUCT_TYPES.get(kind, "edible"),
+    }
 
 
 def match_ingredients(state: AgentState) -> AgentState:
     """Exact names, synonyms and codes only."""
     matches, not_found = [], []
     for name in state["raw_ingredients"]:
-        entries = find(name, state.get("product_type", "edible"))
+        entries = find(name, state.get("product_type") or "edible")
         matches += [{"ingredient": name, "match": entry} for entry in entries]
         if not entries:
             not_found.append(name)
@@ -104,11 +126,13 @@ def write_report(state: AgentState) -> AgentState:
             "status": "unreadable",
             "summary": state["extraction_error"],
             "error_kind": state["error_kind"],
+            "retry_after": state.get("retry_after"),
             "flagged": [], "possible": [], "not_on_list": [],
         }}
 
     matches = state.get("matches", [])
     not_found = state.get("not_found", [])
+    incomplete = state.get("incomplete", False)
     possible = state.get("possible", [])
     listed = len({m["match"]["name"] for m in matches})
 
@@ -122,6 +146,8 @@ def write_report(state: AgentState) -> AgentState:
     else:
         status = "no_match"
         summary = f"None of the {len(not_found)} names matched our list. That doesn't mean the product is safe."
+    if incomplete:
+        summary += " The label was too long to read fully, so some ingredients are missing."
     return {"report": {
         "status": status,
         "summary": summary,

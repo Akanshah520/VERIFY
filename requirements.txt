@@ -1,4 +1,5 @@
 langgraph
 groq
 python-dotenv
+pillow
 streamlit

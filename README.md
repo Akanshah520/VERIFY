@@ -2,24 +2,24 @@
 
 Take a photo of a food or cosmetic label and see which ingredients are on the International Agency for Research on Cancer (IARC) hazard list, and what that listing means.
 
-![VERIFY checking a coal tar shampoo](docs/screenshot.png)
+![VERIFY checking a sunscreen label](docs/screenshot.png)
 
 ## How it works
 
 ```mermaid
 flowchart LR
     A[Photo] --> B[Vision model reads the label]
-    B --> C[You correct any mistakes]
-    P[Pasted list] --> C
-    C --> D[Match exact names, synonyms and codes]
+    B --> D[Match exact names, synonyms and codes]
+    P[Pasted list] --> D
     D -->|some names left| E[Suggest likely misreadings]
     D -->|all matched| F[Report]
     E --> F
+    F -.->|fix a misread name| D
 ```
 
 LangGraph runs the steps. The AI model only reads the label. Plain code decides what is on the list, so the same names always give the same answer.
 
-**The app never says "safe".** If a name isn't on the list, it says so. If the photo is too blurry, it asks for a better one.
+**The app never says "safe".** If a name isn't on the list, it says so. If the photo is too blurry, it asks for a better one. When Groq's free limit is reached, it waits and tries again.
 
 ## What changed from v1
 

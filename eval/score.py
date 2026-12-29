@@ -7,7 +7,6 @@ The free Groq plan is limited, so --photos waits between photos and saves
 each answer. Run it again to retry only the photos that failed.
 """
 import argparse
-import base64
 import json
 import sys
 import time
@@ -63,6 +62,7 @@ def offline(golden):
 
 def with_photos(golden, folder, wait):
     from app.agent.graph import agent
+    from app.agent.photo import prepare
 
     done = read_json(LIVE_RESULTS) if LIVE_RESULTS.exists() else {}
     todo = [g for g in golden if g["image"] not in done]
@@ -71,9 +71,10 @@ def with_photos(golden, folder, wait):
         if not photo.exists():
             print(f"{label['image']}: photo not found, skipped")
             continue
-        image_b64 = base64.b64encode(photo.read_bytes()).decode()
-        report = agent.invoke({"image_b64": image_b64, "product_type": label["product_type"]})["report"]
+        report = agent.invoke({"image_b64": prepare(photo.read_bytes())})["report"]
         print(f"{label['image']}: {report['summary']}")
+        if report.get("error_kind") == "daily_limit":
+            break
         if report.get("error_kind") != "rate_limit":
             done[label["image"]] = report
             LIVE_RESULTS.write_text(json.dumps(done, indent=2), encoding="utf-8")

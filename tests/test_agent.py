@@ -1,17 +1,36 @@
-import json
+import io
 
 import httpx
 import pytest
 from fastapi.testclient import TestClient
 from groq import RateLimitError
+from PIL import Image
 
 from app.agent import nodes
 from app.agent.graph import agent
 from app.main import app
 
 
-def reads(monkeypatch, **reply):
-    monkeypatch.setattr(nodes, "_call_vision", lambda image, tokens: reply)
+def reads(monkeypatch, text, cut_off=False):
+    monkeypatch.setattr(nodes, "_call_vision", lambda image: (text, cut_off))
+
+
+def refuses(monkeypatch, message, headers=None):
+    def vision(image):
+        response = httpx.Response(429, headers=headers, request=httpx.Request("POST", "https://example.com"))
+        raise RateLimitError(message, response=response, body=None)
+
+    monkeypatch.setattr(nodes, "_call_vision", vision)
+
+
+def from_photo(**state):
+    return agent.invoke({"image_b64": "x", **state})["report"]
+
+
+def photo_file():
+    out = io.BytesIO()
+    Image.new("RGB", (20, 20), "white").save(out, "JPEG")
+    return {"image": ("a.jpg", out.getvalue(), "image/jpeg")}
 
 
 def check(names, product_type="topical"):
@@ -32,50 +51,53 @@ def test_same_substance_twice_counts_once():
 
 
 def test_active_ingredients_are_checked(monkeypatch):
-    reads(monkeypatch, active_ingredients=["Coal Tar 0.5%"], ingredients=["Water"], readable=True)
-    report = agent.invoke({"image_b64": "x", "product_type": "topical"})["report"]
-    assert [h["match"]["name"] for h in report["flagged"]] == ["Coal tar"]
+    reads(monkeypatch, "COSMETIC\nCoal Tar 0.5%\nWater")
+    assert [h["match"]["name"] for h in from_photo()["flagged"]] == ["Coal tar"]
 
 
-@pytest.mark.parametrize("reply", [
-    {"ingredients": ["Water"], "readable": False},
-    {"active_ingredients": [], "ingredients": [], "readable": True},
-])
-def test_unreadable_label_is_reported(monkeypatch, reply):
-    reads(monkeypatch, **reply)
-    report = agent.invoke({"image_b64": "x", "product_type": "edible"})["report"]
-    assert report["status"] == "unreadable"
+def test_product_type_is_read_from_the_photo(monkeypatch):
+    reads(monkeypatch, "FOOD\n- 951\n- Salt")
+    assert from_photo()["status"] == "flagged"
+    reads(monkeypatch, "COSMETIC\n951\nWater")
+    assert from_photo()["status"] == "no_match"
 
 
-def test_cut_short_reply_is_retried_with_more_tokens(monkeypatch):
-    tried = []
+def test_names_starting_with_a_number_are_kept(monkeypatch):
+    reads(monkeypatch, "COSMETIC\n1,4-Dioxane\n2) Water\n3. Talc")
+    assert [h["ingredient"] for h in from_photo()["flagged"]] == ["1,4-Dioxane", "Talc"]
 
-    def vision(image, tokens):
-        tried.append(tokens)
-        if len(tried) == 1:
-            raise json.JSONDecodeError("cut", "", 0)
-        return {"ingredients": ["Talc"], "readable": True}
 
-    monkeypatch.setattr(nodes, "_call_vision", vision)
-    report = agent.invoke({"image_b64": "x", "product_type": "topical"})["report"]
-    assert tried == [2048, 4096]
-    assert report["status"] == "flagged"
+@pytest.mark.parametrize("text", ["BLURRY", "", "FOOD"])
+def test_unreadable_label_is_reported(monkeypatch, text):
+    reads(monkeypatch, text)
+    assert from_photo()["error_kind"] == "unreadable"
+
+
+def test_cut_off_list_is_called_incomplete(monkeypatch):
+    reads(monkeypatch, "COSMETIC\nTalc\nWater\nSod", cut_off=True)
+    report = from_photo()
+    assert "some ingredients are missing" in report["summary"]
+    assert report["not_on_list"] == ["Water"]
+
+
+def test_minute_limit_says_how_long_to_wait(monkeypatch):
+    refuses(monkeypatch, "Rate limit reached on tokens per minute (TPM)", {"retry-after": "12"})
+    report = from_photo()
+    assert (report["error_kind"], report["retry_after"]) == ("rate_limit", 12)
+
+
+def test_daily_limit_does_not_ask_to_wait(monkeypatch):
+    refuses(monkeypatch, "Rate limit reached on requests per day (RPD)", {"retry-after": "900"})
+    report = from_photo()
+    assert (report["error_kind"], report["retry_after"]) == ("daily_limit", None)
 
 
 def test_api_status_codes(monkeypatch):
     client = TestClient(app)
-    files = {"image": ("a.jpg", b"x", "image/jpeg")}
-
-    reads(monkeypatch, ingredients=["Aspartame"], readable=True)
-    assert client.post("/analyze", files=files).json()["status"] == "flagged"
-
-    reads(monkeypatch, ingredients=[], readable=False)
-    assert client.post("/analyze", files=files).status_code == 422
-
-    def limited(image, tokens):
-        response = httpx.Response(429, request=httpx.Request("POST", "https://example.com"))
-        raise RateLimitError("limit", response=response, body=None)
-
-    monkeypatch.setattr(nodes, "_call_vision", limited)
-    assert client.post("/analyze", files=files).status_code == 429
-    assert client.post("/analyze", files=files, data={"product_type": "pet"}).status_code == 422
+    reads(monkeypatch, "FOOD\nAspartame")
+    assert client.post("/analyze", files=photo_file()).json()["status"] == "flagged"
+    assert client.post("/analyze", files={"image": ("a.jpg", b"x", "image/jpeg")}).status_code == 415
+    reads(monkeypatch, "BLURRY")
+    assert client.post("/analyze", files=photo_file()).status_code == 422
+    refuses(monkeypatch, "Rate limit reached")
+    assert client.post("/analyze", files=photo_file()).status_code == 429
