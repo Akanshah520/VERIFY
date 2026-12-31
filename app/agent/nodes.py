@@ -178,7 +178,7 @@ def write_report(state: AgentState) -> AgentState:
         status = "no_match"
         summary = f"None of the {len(not_found)} names matched our list. That doesn't mean the product is safe."
     if incomplete:
-        summary += " The label was too long to read fully, so some ingredients are missing."
+        summary += " Part of the label could not be read, so some ingredients are missing."
     return {"report": {
         "status": status,
         "summary": summary,

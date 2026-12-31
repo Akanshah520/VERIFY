@@ -18,7 +18,7 @@ except FileNotFoundError:
 
 from app.agent.graph import agent  # noqa: E402
 from app.agent.nodes import extract_ingredients  # noqa: E402
-from app.agent.photo import prepare  # noqa: E402
+from app.agent.photo import is_small, prepare  # noqa: E402
 
 SAMPLES = json.loads((Path(__file__).parent / "data" / "samples.json").read_text(encoding="utf-8"))
 KIND_NAMES = {"edible": "Food or drink", "topical": "Skin, hair or makeup"}
@@ -103,6 +103,8 @@ with photo_tab:
             if not st.session_state["photo_error"]:
                 check(result["raw_ingredients"], result["product_type"], result["incomplete"])
             st.rerun()
+        if not st.session_state["photo_error"] and is_small(photo.getvalue()):
+            st.info("This photo is small, so some names may be misread. A closer photo works better.")
         if st.session_state["photo_error"]:
             st.warning(st.session_state["photo_error"])
 
