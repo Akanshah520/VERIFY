@@ -1,5 +1,7 @@
 # VERIFY: ingredient hazard checker
 
+**[Try the live app]((https://verify-label-check.streamlit.app/))** (if it's asleep, click the wake-up button and give it a minute)
+
 Take a photo of a food or cosmetic label and see which ingredients are on the International Agency for Research on Cancer (IARC) hazard list, and what that listing means.
 
 ![VERIFY checking a sunscreen label](docs/screenshot.png)
@@ -33,22 +35,23 @@ v2 uses an answer key read from the photos, matches exact names and synonyms, an
 
 ## Results
 
-| Test | Products | Precision | Recall |
-|---|---|---|---|
-| v1, as it ran | 13 | 0.83 | 0.56 |
-| v2 matching, using the same names v1 read | 13 | 1.00 | 0.89 |
+Both versions, scored on the same 13 label photos:
 
-v1 reported a recall of 0.71 against its old answer key. The other 7 of the 20 products are left out because v1 hit a rate limit on them.
+| | Precision | Recall |
+|---|---|---|
+| v1 | 0.83 | 0.56 |
+| v2 | 1.00 | 0.78 |
+
+v1 could read only 13 of the 20 test photos, because it hit a rate limit on the rest. v2 read 19, and found 10 of the 13 listed substances on them with no false alarms (recall 0.77).
 
 Read these numbers with care:
 
-- The synonyms were written with these 20 products in view. A fair score needs new photos.
-- The second row tests matching only. The new label-reading prompt has not been scored yet.
-- 13 products is a small test.
+- I improved v2 using these same photos, so a fair score needs new ones. That test is next.
+- All 3 misses came from misreading the photo, not from matching. One of them is still a coal tar shampoo.
+- On blurry labels the model sometimes repeats itself or makes up codes. The app rejects long runs of made-up codes and says when part of a label could not be read.
+- This is a small test.
 
-Run it yourself with `python eval/score.py`. It needs no API key.
-
-To score the whole app on photos, run `python eval/score.py --photos image_corpus`. The photos are not in this repo because they are copyrighted.
+`python eval/score.py` compares v1 with the new matching step, and needs no API key. `python eval/score.py --photos image_corpus` scores the whole app. The photos are not in this repo because they are copyrighted.
 
 ## Data
 
