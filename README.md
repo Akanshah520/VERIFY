@@ -1,6 +1,6 @@
 # VERIFY: ingredient hazard checker
 
-**[Try the live app]((https://verify-label-check.streamlit.app/))** (if it's asleep, click the wake-up button and give it a minute)
+**[Try the live app](https://verify-label-check.streamlit.app/)** (if it's asleep, click the wake-up button and give it a minute)
 
 Take a photo of a food or cosmetic label and see which ingredients are on the International Agency for Research on Cancer (IARC) hazard list, and what that listing means.
 
