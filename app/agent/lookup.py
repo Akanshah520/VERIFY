@@ -25,6 +25,9 @@ GROUP_MEANING = {
 }
 
 _PERCENT = re.compile(r"\d+(?:\.\d+)?\s*%(?:\s*w/w)?")
+# Dose and drug-standard marks, as in "Metronidazole IP 400 mg".
+_DOSE = re.compile(r"\b\d+(?:\.\d+)?\s*(?:mg|mcg|g|ml|iu)\b")
+_STANDARD = re.compile(r"\b(?:i\.?p|b\.?p|u\.?s\.?p|ph\.?\s?eur)\b\.?")
 _CODE = re.compile(r"^(?:e|ins)?\s*(\d{3,4}[a-z]?)$")
 _COLOUR_INDEX = re.compile(r"^ci\s*(\d{5})$")
 
@@ -34,7 +37,7 @@ def clean(name):
     text = unicodedata.normalize("NFKD", name)
     text = "".join(c for c in text if not unicodedata.combining(c)).lower()
     text = _PERCENT.sub(" ", text)
-    text = re.sub(r"\busp\b", " ", text)
+    text = _DOSE.sub(" ", _STANDARD.sub(" ", text))
     text = re.sub(r"[^a-z0-9]+", " ", text)
     return " ".join(text.split())
 

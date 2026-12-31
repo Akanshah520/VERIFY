@@ -56,3 +56,8 @@ def test_different_ingredients_are_not_suggested(text):
 def test_any_coal_tar_wording_matches():
     assert names("Sulfated Coal Tar Extract 2.5%", "topical") == ["Coal tar"]
     assert names("charcoal target", "topical") == []
+
+
+@pytest.mark.parametrize("text", ["Metronidazole IP", "Metronidazole I.P. 400 mg", "Metronidazole B.P.", "Metronidazole USP 5 mg"])
+def test_drug_standards_and_doses_are_ignored(text):
+    assert names(text, "topical") == ["Metronidazole"]
