@@ -26,7 +26,11 @@ After that, write one ingredient per line, with nothing else:
 - Start with anything under "Active ingredient" or "Drug Facts".
 - Then the ingredients or inactive ingredients.
 - Put each item from a bracketed list on its own line.
-- Keep additive codes such as 951 or E171."""
+- Keep additive codes such as 951 or E171.
+- Stop after the last ingredient. Leave out warnings, directions, nutrition facts, \
+allergy notes, addresses and slogans.
+- But do include a sweetener named elsewhere, such as "contains aspartame".
+- Never fill in codes or names from memory. Leave out any word you can't read."""
 
 PRODUCT_TYPES = {"FOOD": "edible", "COSMETIC": "topical"}
 
@@ -72,11 +76,36 @@ def _limit_reached(error):
 def _parse(text):
     """Split the reply into its first-line label and the ingredient names."""
     lines = [re.sub(r"^\s*(?:[-*\u2022]|\d+[.)]\s)\s*", "", line).strip(" .,") for line in text.splitlines()]
-    lines = [line for line in lines if line]
+    lines = [re.sub(r"^contains:?\s+", "", line, flags=re.IGNORECASE) for line in lines if line]
     kind = lines[0].upper().strip(":* ") if lines else "BLURRY"
     if kind in (*PRODUCT_TYPES, "BLURRY"):
         lines = lines[1:]
     return kind, list(dict.fromkeys(lines))
+
+
+# Models sometimes copy the rest of the label too. A Prop 65 warning that mentions
+# lead must not make lead an ingredient.
+_NOT_INGREDIENTS = re.compile(
+    r"\b(warnings?|distributed|manufactured|mfd|mkt|marketed|made in|store in|keep out|"
+    r"questions|directions|for external use|ask a doctor|net (?:wt|weight|quantity)|best before|"
+    r"calories|per serving|daily value|lic|drug facts|gluten free)\b|www\.|@|\d{3}-\d{3,4}",
+    re.IGNORECASE)
+_LONGEST_NAME = 90
+
+
+def _is_ingredient(line):
+    return len(line) <= _LONGEST_NAME and not _NOT_INGREDIENTS.search(line)
+
+
+def _is_counting(names):
+    """True when the model lists E500, E501, E502... instead of reading the label."""
+    codes = [re.fullmatch(r"(?:e|ins)?\s*(\d{3,4})[a-z]?", n.lower()) for n in names]
+    run = 1
+    for before, after in zip(codes, codes[1:]):
+        run = run + 1 if before and after and int(after[1]) == int(before[1]) + 1 else 1
+        if run >= 6:
+            return True
+    return False
 
 
 def extract_ingredients(state: AgentState) -> AgentState:
@@ -88,12 +117,14 @@ def extract_ingredients(state: AgentState) -> AgentState:
         return _limit_reached(error)
 
     kind, names = _parse(text)
-    if kind == "BLURRY" or not names:
+    names = [name for name in names if _is_ingredient(name)]
+    if kind == "BLURRY" or not names or _is_counting(names):
         return _failed("unreadable", "The ingredients are too blurry to read safely. Try a sharper, closer photo.")
     if cut_off and len(names) > 1:
         names.pop()  # the last name may be half a word
     return {
         "raw_ingredients": names,
+        "extraction_error": None,
         "incomplete": cut_off,
         "product_type": state.get("product_type") or PRODUCT_TYPES.get(kind, "edible"),
     }

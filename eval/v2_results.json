@@ -1,0 +1,542 @@
+{
+  "Avene_pt.jpg": {
+    "status": "flagged",
+    "summary": "1 substance on this label is on IARC's cancer-hazard list.",
+    "flagged": [
+      {
+        "ingredient": "TITANIUM DIOXIDE",
+        "match": {
+          "name": "Titanium dioxide",
+          "cas_number": "13463-67-7",
+          "iarc_group": "2B",
+          "meaning": "possibly carcinogenic to humans",
+          "volume": "93",
+          "context": "The evidence is for breathing in the dust. It matters most for loose powders and sprays."
+        }
+      }
+    ],
+    "possible": [],
+    "not_on_list": [
+      "ZINC OXIDE"
+    ]
+  },
+  "Bisleri_ne.png": {
+    "status": "no_match",
+    "summary": "None of the 4 names matched our list. That doesn't mean the product is safe.",
+    "flagged": [],
+    "possible": [],
+    "not_on_list": [
+      "TREATED WATER",
+      "SALTS OF CALCIUM (1.0+mg)",
+      "SALTS OF MAGNESIUM (0.5+mg)",
+      "SALTS OF POTASSIUM (0.1+mg)"
+    ]
+  },
+  "Canderal_pe.jpg": {
+    "status": "flagged",
+    "summary": "1 substance on this label is on IARC's cancer-hazard list.",
+    "flagged": [
+      {
+        "ingredient": "aspartaam (E951)",
+        "match": {
+          "name": "Aspartame",
+          "cas_number": "22839-47-0",
+          "iarc_group": "2B",
+          "meaning": "possibly carcinogenic to humans",
+          "volume": "134",
+          "context": "Sweetener. Possibly carcinogenic when eaten."
+        }
+      }
+    ],
+    "possible": [],
+    "not_on_list": [
+      "Lactose (afkomstig van melk)",
+      "Zuurstof",
+      "cariotine (een bron van fytochemicalen)",
+      "acesulfame-K (0,37%)",
+      "stabilisator: microcristalline cellulose",
+      "verdikkingsmiddel: natrium carboxymethylcellulose",
+      "sucralose"
+    ]
+  },
+  "DHS_tar_pt.jpg": {
+    "status": "flagged",
+    "summary": "1 substance on this label is on IARC's cancer-hazard list.",
+    "flagged": [
+      {
+        "ingredient": "2.5% Solubilized Coal Tar Extract",
+        "match": {
+          "name": "Coal tar",
+          "cas_number": "8007-45-2",
+          "iarc_group": "1",
+          "meaning": "carcinogenic to humans",
+          "volume": "100F",
+          "context": "IARC's entry is for coal-tar distillation. The strongest evidence comes from work exposure."
+        }
+      },
+      {
+        "ingredient": "[0.5% Coal Tar]",
+        "match": {
+          "name": "Coal tar",
+          "cas_number": "8007-45-2",
+          "iarc_group": "1",
+          "meaning": "carcinogenic to humans",
+          "volume": "100F",
+          "context": "IARC's entry is for coal-tar distillation. The strongest evidence comes from work exposure."
+        }
+      }
+    ],
+    "possible": [],
+    "not_on_list": [
+      "Purified Water",
+      "Sodium Laureth Sulfate",
+      "Cocamidopropyl Hydroxysultaine",
+      "PEG 8 Distearate",
+      "Sodium Chloride",
+      "Citric Acid"
+    ]
+  },
+  "Neutrogena_nt.jpg": {
+    "status": "no_match",
+    "summary": "None of the 10 names matched our list. That doesn't mean the product is safe.",
+    "flagged": [],
+    "possible": [],
+    "not_on_list": [
+      "Salicylic Acid 3%",
+      "Water",
+      "Sodium C14-16 Olefin Sulfonate",
+      "Cocamidopropyl Betaine",
+      "Polyquaternium-22",
+      "Sodium Citrate",
+      "Sodium Lauroyl Sarcosinate",
+      "Hexylene Glycol",
+      "Linoamidopropyl PG-Dimonium Chloride",
+      "Phenoxyethanol"
+    ]
+  },
+  "Nizoral_nt.png": {
+    "status": "no_match",
+    "summary": "None of the 18 names matched our list. That doesn't mean the product is safe.",
+    "flagged": [],
+    "possible": [],
+    "not_on_list": [
+      "Ketoconazole 1% w/w",
+      "benzyl alcohol",
+      "BHT",
+      "blue 1",
+      "citric acid",
+      "cocamide MEA",
+      "fragrance",
+      "glycol distearate",
+      "hydrochloric acid",
+      "hydroxypropyl methylcellulose",
+      "polyquaternium-7",
+      "sodium benzoate",
+      "sodium chloride",
+      "sodium cocoyl sarcosinate",
+      "sodium hydroxide",
+      "sodium laureth sulfate",
+      "tetrasodium EDTA",
+      "water"
+    ]
+  },
+  "Thera_pt.jfif": {
+    "status": "flagged",
+    "summary": "1 substance on this label is on IARC's cancer-hazard list.",
+    "flagged": [
+      {
+        "ingredient": "Sulfated Coal Tar Extract 2.5%",
+        "match": {
+          "name": "Coal tar",
+          "cas_number": "8007-45-2",
+          "iarc_group": "1",
+          "meaning": "carcinogenic to humans",
+          "volume": "100F",
+          "context": "IARC's entry is for coal-tar distillation. The strongest evidence comes from work exposure."
+        }
+      },
+      {
+        "ingredient": "Coal Tar, 0.5%",
+        "match": {
+          "name": "Coal tar",
+          "cas_number": "8007-45-2",
+          "iarc_group": "1",
+          "meaning": "carcinogenic to humans",
+          "volume": "100F",
+          "context": "IARC's entry is for coal-tar distillation. The strongest evidence comes from work exposure."
+        }
+      }
+    ],
+    "possible": [],
+    "not_on_list": [
+      "water",
+      "sodium laureth sulfate",
+      "cocamide MEA",
+      "cocamidopropyl betaine",
+      "laureth-4",
+      "fragrance",
+      "polysorbate 20",
+      "citric acid",
+      "sodium chloride",
+      "tetrasodium EDTA",
+      "DMDM hydantoin",
+      "caramel",
+      "red 40"
+    ]
+  },
+  "allergy_info_ne.jpg": {
+    "status": "no_match",
+    "summary": "None of the 20 names matched our list. That doesn't mean the product is safe.",
+    "flagged": [],
+    "possible": [],
+    "not_on_list": [
+      "ENRICHED WHEAT FLOUR",
+      "SUGAR/GLUCOSE-FRUCTOSE",
+      "DARK CHOCOLATE CHUNK",
+      "CHOCOLATE LIQUOR",
+      "SUGAR",
+      "DEXTROSE",
+      "COCOA BUTTER",
+      "MILK INGREDIENTS",
+      "SOYA LECITHIN",
+      "NATURAL FLAVOUR",
+      "CHOCOLATE CHIPS",
+      "SALT",
+      "ARTIFICIAL FLAVOUR",
+      "MODIFIED PALM OIL",
+      "COCOA POWDER",
+      "CANOLA AND/OR SOYA OIL",
+      "LIQUID WHOLE EGGS",
+      "SODIUM BICARBONATE",
+      "BAKING POWDER",
+      "NATURAL AND ARTIFICIAL FLAVOUR"
+    ]
+  },
+  "bbread_ne.png": {
+    "status": "no_match",
+    "summary": "None of the 14 names matched our list. That doesn't mean the product is safe.",
+    "flagged": [],
+    "possible": [],
+    "not_on_list": [
+      "Whole Wheat Flour",
+      "Refined Wheat Flour",
+      "Water",
+      "Yeast",
+      "Gluten",
+      "Wheat Bran",
+      "Soya Flour",
+      "Emulsifiers (471, 481)",
+      "Class II Preservative (282)",
+      "Condensed Milk",
+      "Antioxidant (300)",
+      "Propper (1100)",
+      "Acidity Regulator (260)",
+      "Trehalose"
+    ]
+  },
+  "coke_pe.jfif": {
+    "status": "flagged",
+    "summary": "1 substance on this label is on IARC's cancer-hazard list.",
+    "flagged": [
+      {
+        "ingredient": "ASPARTAME",
+        "match": {
+          "name": "Aspartame",
+          "cas_number": "22839-47-0",
+          "iarc_group": "2B",
+          "meaning": "possibly carcinogenic to humans",
+          "volume": "134",
+          "context": "Sweetener. Possibly carcinogenic when eaten."
+        }
+      }
+    ],
+    "possible": [],
+    "not_on_list": [
+      "CARBONATED WATER",
+      "ACESULFAME POTASSIUM",
+      "PHOSPHORIC ACID",
+      "CITRIC ACID",
+      "BROWN COLORING (CARAMEL COLOR)",
+      "CAFFEINE",
+      "NATURAL FLAVORING"
+    ]
+  },
+  "equal_pe.jpg": {
+    "status": "flagged",
+    "summary": "1 substance on this label is on IARC's cancer-hazard list.",
+    "flagged": [
+      {
+        "ingredient": "Aspartame",
+        "match": {
+          "name": "Aspartame",
+          "cas_number": "22839-47-0",
+          "iarc_group": "2B",
+          "meaning": "possibly carcinogenic to humans",
+          "volume": "134",
+          "context": "Sweetener. Possibly carcinogenic when eaten."
+        }
+      }
+    ],
+    "possible": [],
+    "not_on_list": [
+      "Dextrose with maltodextrin",
+      "Acesulfame potassium",
+      "Phenylketonurics: contains phenylalanine"
+    ]
+  },
+  "fizz_ne.jpg": {
+    "status": "no_match",
+    "summary": "None of the 1 names matched our list. That doesn't mean the product is safe. The label was too long to read fully, so some ingredients are missing.",
+    "flagged": [],
+    "possible": [],
+    "not_on_list": [
+      "CARBONATED WATER"
+    ]
+  },
+  "fruit_jelly_ne.jpg": {
+    "status": "no_match",
+    "summary": "None of the 26 names matched our list. That doesn't mean the product is safe.",
+    "flagged": [],
+    "possible": [],
+    "not_on_list": [
+      "Glucose Syrup",
+      "Sugar",
+      "Dextrose",
+      "Modified Tapioca Starch",
+      "Modified Potato Starch",
+      "Citric Acid",
+      "Malic Acid",
+      "Lactic Acid",
+      "Rice Protein",
+      "Invert Sugar Syrup",
+      "E331",
+      "E332",
+      "Pectin (from Fruit)",
+      "Flavourings",
+      "Paprika Extract",
+      "Coconut Oil",
+      "Palm Kernel Oil",
+      "Apple",
+      "Blackcurrant",
+      "Carrot",
+      "Hibiscus",
+      "Pumpkin",
+      "Radish",
+      "Tomato",
+      "Carnauba Wax",
+      "Potato Protein"
+    ]
+  },
+  "lakme_powder_pt.jpg": {
+    "status": "flagged",
+    "summary": "1 substance on this label is on IARC's cancer-hazard list.",
+    "flagged": [
+      {
+        "ingredient": "TALC",
+        "match": {
+          "name": "Talc",
+          "cas_number": "14807-96-6",
+          "iarc_group": "2A",
+          "meaning": "probably carcinogenic to humans",
+          "volume": "136",
+          "context": "IARC moved talc to Group 2A in 2024."
+        }
+      }
+    ],
+    "possible": [],
+    "not_on_list": [
+      "CALCIUM CARBONATE",
+      "ZINC STEARATE",
+      "MAGNESIUM STEARATE",
+      "ALUMINUM STARCH OCTENYL SUCCINATE",
+      "PERFUME",
+      "DIPROPYLENE GLYCOL",
+      "ACID",
+      "NIACINAMIDE",
+      "TOCOPHERYL ACETATE",
+      "METHYL PARABEN",
+      "PYRIDOXINE HYDROCHLORIDE",
+      "ZINC OXIDE",
+      "OCTYL METHOXY CINNAMATE",
+      "ALPHA-ISOMETHYL IONONE",
+      "BENZYL ALCOHOL",
+      "BENZYL SALICYLATE",
+      "CINNAMYL ALCOHOL",
+      "CITRAL",
+      "CITRONELLOL",
+      "COUMARIN",
+      "GERANIOL",
+      "HEXYL CINNAMAL",
+      "LIMONENE",
+      "LINALOOL",
+      "CI 77491",
+      "CI 15850",
+      "CI 19140"
+    ]
+  },
+  "protein_bar_ne.jpg": {
+    "status": "no_match",
+    "summary": "None of the 35 names matched our list. That doesn't mean the product is safe.",
+    "flagged": [],
+    "possible": [],
+    "not_on_list": [
+      "Oats",
+      "Honey",
+      "Cashew",
+      "Butter",
+      "(Cashews)",
+      "Egg",
+      "White",
+      "Almonds",
+      "Pumpkin",
+      "Seeds",
+      "Brown",
+      "Rice",
+      "Chocolate",
+      "High",
+      "Oleic",
+      "Sunflower",
+      "Oil",
+      "Cacao",
+      "Natural",
+      "Flavors",
+      "Sea",
+      "Salt",
+      "Cocoa",
+      "Contains",
+      "Cashews",
+      "Eggs",
+      "May",
+      "contain",
+      "peanuts",
+      "other",
+      "tree",
+      "nuts",
+      "milk",
+      "and",
+      "soy"
+    ]
+  },
+  "rite_pt.png": {
+    "status": "no_match",
+    "summary": "None of the 19 names matched our list. That doesn't mean the product is safe.",
+    "flagged": [],
+    "possible": [],
+    "not_on_list": [
+      "Salicylic acid or extract 4.0%",
+      "water",
+      "sodium laurth sulfate",
+      "cocoamidopropyl betaine",
+      "cocoamide MEA",
+      "laureth-4",
+      "polyacrylate 20",
+      "bis-hydroxyethyl dimethyl ammonium chloride",
+      "PEG-120 methyl glucose dioleate",
+      "disodium EDTA",
+      "citric acid",
+      "phenoxyethanol",
+      "fragrance",
+      "methylparaben",
+      "propylparaben",
+      "red 40",
+      "blue 1",
+      "yellow 5",
+      "yellow 6"
+    ]
+  },
+  "snickers_ne.jpg": {
+    "status": "no_match",
+    "summary": "None of the 20 names matched our list. That doesn't mean the product is safe.",
+    "flagged": [],
+    "possible": [],
+    "not_on_list": [
+      "Date Paste (44%)",
+      "Peanuts (32%)",
+      "Peanuts",
+      "Palm Oil",
+      "Glucose Syrup",
+      "Milk Chocolate (13%)",
+      "Sugar",
+      "Cocoa Butter",
+      "Skimmed Milk Powder",
+      "Cocoa Mass",
+      "Lactose",
+      "Whey Permeate [from Milk]",
+      "Palm Fat",
+      "Whey Powder [from Milk]",
+      "Milk Fat",
+      "Emulsifier (Soya Lecithin)",
+      "Vanilla Extract",
+      "Raisins (10%)",
+      "Flavouring",
+      "Salt"
+    ]
+  },
+  "tarsum_pt.jpg": {
+    "status": "flagged",
+    "summary": "3 substances on this label are on IARC's cancer-hazard list.",
+    "flagged": [
+      {
+        "ingredient": "2% Coal Tar (10% LCD equivalent to 2% coal tar)",
+        "match": {
+          "name": "Coal tar",
+          "cas_number": "8007-45-2",
+          "iarc_group": "1",
+          "meaning": "carcinogenic to humans",
+          "volume": "100F",
+          "context": "IARC's entry is for coal-tar distillation. The strongest evidence comes from work exposure."
+        }
+      },
+      {
+        "ingredient": "Cocamide DEA",
+        "match": {
+          "name": "Coconut oil diethanolamine condensate",
+          "cas_number": "68603-42-9",
+          "iarc_group": "2B",
+          "meaning": "possibly carcinogenic to humans",
+          "volume": "101",
+          "context": "Foaming agent in some shampoos and soaps. Cocamide MEA is a different ingredient."
+        }
+      },
+      {
+        "ingredient": "Alcohol",
+        "match": {
+          "name": "Ethanol",
+          "cas_number": "64-17-5",
+          "iarc_group": "1",
+          "meaning": "carcinogenic to humans",
+          "volume": "100E",
+          "context": "The evidence is for drinking alcoholic beverages and not for skin products."
+        }
+      }
+    ],
+    "possible": [],
+    "not_on_list": [
+      "Water",
+      "TEA-Lauryl Sulfate",
+      "Sodium Lauryl Sulfate",
+      "Salicylic Acid",
+      "Sodium Chloride",
+      "Fragrance"
+    ]
+  },
+  "mac_lipstick_pt.jpg": {
+    "status": "no_match",
+    "summary": "None of the 11 names matched our list. That doesn't mean the product is safe. The label was too long to read fully, so some ingredients are missing.",
+    "flagged": [],
+    "possible": [],
+    "not_on_list": [
+      "RICINUS COMMUNIS (CASTOR) SEED OIL",
+      "SILICA",
+      "TRIETHYLHEXYL ISONONANOATE",
+      "PARAFFIN",
+      "OZOKERITE",
+      "ISONYL ISONONANOATE",
+      "PHENYL TRIMETHICONE",
+      "CRYSTALLINE MICROCRISTALLINE WAX",
+      "ETHYLHEXYL PALMITATE",
+      "COPERNICIA CERIFERA (CARNAUBA) WAX",
+      "CERA ALBA (BEESWAX)"
+    ]
+  }
+}

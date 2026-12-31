@@ -73,6 +73,28 @@ def test_unreadable_label_is_reported(monkeypatch, text):
     assert from_photo()["error_kind"] == "unreadable"
 
 
+def test_warnings_and_addresses_are_not_ingredients(monkeypatch):
+    reads(monkeypatch, "COSMETIC\nWater\nWARNING: CAN EXPOSE YOU TO CHEMICALS INCLUDING [lead, tar]\nMade in Canada\nwww.example.com")
+    report = from_photo()
+    assert report["flagged"] == []
+    assert report["not_on_list"] == ["Water"]
+
+
+def test_sweetener_in_a_contains_note_is_kept(monkeypatch):
+    reads(monkeypatch, "FOOD\nCarbonated Water\nContains: Aspartame")
+    assert from_photo()["status"] == "flagged"
+
+
+def test_made_up_run_of_codes_is_unreadable(monkeypatch):
+    reads(monkeypatch, "FOOD\nLactose\n" + "\n".join(f"E{n}" for n in range(500, 600)))
+    assert from_photo()["error_kind"] == "unreadable"
+
+
+def test_real_codes_are_kept(monkeypatch):
+    reads(monkeypatch, "FOOD\nWater\nE330\nE331\nE332\nE951")
+    assert [h["ingredient"] for h in from_photo()["flagged"]] == ["E951"]
+
+
 def test_cut_off_list_is_called_incomplete(monkeypatch):
     reads(monkeypatch, "COSMETIC\nTalc\nWater\nSod", cut_off=True)
     report = from_photo()

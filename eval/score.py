@@ -60,11 +60,11 @@ def offline(golden):
     return before, after, perfect
 
 
-def with_photos(golden, folder, wait):
+def with_photos(golden, folder, wait, fresh):
     from app.agent.graph import agent
     from app.agent.photo import prepare
 
-    done = read_json(LIVE_RESULTS) if LIVE_RESULTS.exists() else {}
+    done = read_json(LIVE_RESULTS) if LIVE_RESULTS.exists() and not fresh else {}
     todo = [g for g in golden if g["image"] not in done]
     for i, label in enumerate(todo):
         photo = folder / label["image"]
@@ -82,11 +82,15 @@ def with_photos(golden, folder, wait):
             time.sleep(wait)
 
     pairs = []
+    print("\nMistakes:")
     for label in golden:
         if label["image"] in done:
-            truth = cas_numbers(label["listed_substances"], label["product_type"])
-            flagged = done[label["image"]]["flagged"]
-            pairs.append((truth, {h["match"]["cas_number"] or h["match"]["name"] for h in flagged}))
+            listed = set(label["listed_substances"])
+            flagged = {h["match"]["name"] for h in done[label["image"]]["flagged"]}
+            pairs.append((listed, flagged))
+            if listed != flagged:
+                print(f"  {label['image']}: missed {sorted(listed - flagged) or 'nothing'}, "
+                      f"false alarms {sorted(flagged - listed) or 'none'}")
     # Unreadable photos stay in, so their listed substances count as missed.
     unreadable = sum(r["status"] == "unreadable" for r in done.values())
     score(f"\nv2, full run ({unreadable} photos reported as unreadable)", pairs)
@@ -97,9 +101,10 @@ if __name__ == "__main__":
     parser.add_argument("--photos", type=Path, help="folder with the photos")
     parser.add_argument("--labels", type=Path, default=HERE / "golden_labels.json")
     parser.add_argument("--wait", type=int, default=60, help="seconds between photos")
+    parser.add_argument("--fresh", action="store_true", help="ignore saved answers and read every photo again")
     args = parser.parse_args()
     labels = read_json(args.labels)
     if args.photos:
-        with_photos(labels, args.photos, args.wait)
+        with_photos(labels, args.photos, args.wait, args.fresh)
     else:
         offline(labels)

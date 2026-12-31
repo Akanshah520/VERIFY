@@ -51,3 +51,8 @@ def test_misread_name_is_only_a_suggestion():
 @pytest.mark.parametrize("text", ["hydrochloric acid", "Cocamide MEA", "water", "Benzyl Alcohol", "Sodium Citrate"])
 def test_different_ingredients_are_not_suggested(text):
     assert suggest(text) is None
+
+
+def test_any_coal_tar_wording_matches():
+    assert names("Sulfated Coal Tar Extract 2.5%", "topical") == ["Coal tar"]
+    assert names("charcoal target", "topical") == []

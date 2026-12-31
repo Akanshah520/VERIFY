@@ -10,6 +10,10 @@ import unicodedata
 from functools import lru_cache
 from pathlib import Path
 
+# Any wording that includes one of these is the listed substance, such as
+# "sulfonated coal tar solution". Keep this short: most names are not like that.
+PHRASES = ("coal tar",)
+
 DATA_DIR = Path(__file__).resolve().parents[2] / "data"
 CURATED_CSV = DATA_DIR / "iarc_label_agents.csv"  # common label ingredients, with synonyms
 FULL_CSV = DATA_DIR / "iarc_full.csv"             # the whole list, written by build_kb.py
@@ -95,7 +99,10 @@ def find(name, product_type="edible"):
     index = load_index()
     found = {}
     for part in name_parts(name):
-        entry = index.get(_key(clean(part), product_type == "edible"))
+        cleaned = clean(part)
+        entry = index.get(_key(cleaned, product_type == "edible"))
+        if not entry:
+            entry = next((index[p] for p in PHRASES if f" {p} " in f" {cleaned} "), None)
         if entry:
             found[entry["name"]] = entry
     return list(found.values())
