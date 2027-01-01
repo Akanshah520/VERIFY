@@ -1,5 +1,6 @@
 import pytest
 
+from app.agent import lookup
 from app.agent.lookup import find, suggest
 
 
@@ -61,3 +62,9 @@ def test_any_coal_tar_wording_matches():
 @pytest.mark.parametrize("text", ["Metronidazole IP", "Metronidazole I.P. 400 mg", "Metronidazole B.P.", "Metronidazole USP 5 mg"])
 def test_drug_standards_and_doses_are_ignored(text):
     assert names(text, "topical") == ["Metronidazole"]
+
+
+def test_missing_data_is_an_error_and_not_an_all_clear(monkeypatch, tmp_path):
+    monkeypatch.setattr(lookup, "FULL_CSV", tmp_path / "missing.csv")
+    with pytest.raises(FileNotFoundError):
+        lookup.load_index.__wrapped__()

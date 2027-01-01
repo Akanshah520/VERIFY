@@ -68,13 +68,22 @@ def name_parts(name):
     return list(dict.fromkeys(p.strip() for p in parts if p.strip()))
 
 
+def _entry(row):
+    return {
+        "name": row["name"],
+        "cas_number": row["cas_number"] or None,
+        "iarc_group": row["iarc_group"],
+        "meaning": GROUP_MEANING[row["iarc_group"]],
+        "volume": row.get("volume") or None,
+        "context": row.get("context") or None,
+    }
+
+
 @lru_cache(maxsize=1)
 def load_index():
     """Map every name and synonym to its IARC entry."""
     index, known_cas = {}, set()
     for path in (CURATED_CSV, FULL_CSV):
-        if not path.exists():
-            continue
         with open(path, newline="", encoding="utf-8") as f:
             for row in csv.DictReader(f):
                 # The hand-checked file is read first, so its newer groups win.
@@ -82,14 +91,7 @@ def load_index():
                     continue
                 if row["cas_number"]:
                     known_cas.add(row["cas_number"])
-                entry = {
-                    "name": row["name"],
-                    "cas_number": row["cas_number"] or None,
-                    "iarc_group": row["iarc_group"],
-                    "meaning": GROUP_MEANING[row["iarc_group"]],
-                    "volume": row.get("volume") or None,
-                    "context": row.get("context") or None,
-                }
+                entry = _entry(row)
                 for name in (row["name"], *(row.get("aliases") or "").split("|")):
                     key = _key(clean(name), edible=True)
                     if key:
@@ -109,6 +111,25 @@ def find(name, product_type="edible"):
         if entry:
             found[entry["name"]] = entry
     return list(found.values())
+
+
+@lru_cache(maxsize=1)
+def _cas_index():
+    """Map every CAS number to its entries. A few numbers have more than one."""
+    index = {}
+    for path in (FULL_CSV, CURATED_CSV):
+        newer = {}
+        with open(path, newline="", encoding="utf-8") as f:
+            for row in csv.DictReader(f):
+                if row["cas_number"]:
+                    newer.setdefault(row["cas_number"], []).append(_entry(row))
+        index.update(newer)  # the hand-checked file is read last, so its groups win
+    return index
+
+
+def find_cas(cas_number):
+    """Return the IARC entries with this CAS number, such as '50-00-0'."""
+    return list(_cas_index().get(cas_number.strip(), []))
 
 
 def _looks_like(word, other):

@@ -8,3 +8,4 @@ env.yaml
 image_corpus/
 
 .streamlit/secrets.toml
+.cursor/
