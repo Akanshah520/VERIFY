@@ -90,6 +90,8 @@ uvicorn app.main:app --reload   # then open http://127.0.0.1:8000/docs
 
 `mcp_server.py` lets AI apps such as Cursor check ingredients with VERIFY. It uses the same matching code as the live app, needs no API key and runs on your own computer.
 
+![Cursor checking a shampoo with VERIFY](docs/mcp-cursor.png)
+
 | Tool | What it does |
 |---|---|
 | `check_ingredients` | Checks one or more label names, synonyms or additive codes |
@@ -97,6 +99,8 @@ uvicorn app.main:app --reload   # then open http://127.0.0.1:8000/docs
 | `check_with_pubchem` | Looks up a chemical's other names on [PubChem](https://pubchem.ncbi.nlm.nih.gov), then checks their CAS numbers |
 
 If PubChem doesn't answer, the tool tries three times and then reports an error. It never turns a failed lookup into "not listed".
+
+PubChem can also return related chemicals, so its matches come with a note to check that it is the same substance.
 
 To set it up, run `pip install -r requirements-mcp.txt`, then save this as `.cursor/mcp.json` with your own path:
 
